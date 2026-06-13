@@ -1,0 +1,16 @@
+baseURL = "https://phppdf.github.io/"
+languageCode = "en-us"
+title = "phppdf"
+theme = "phppdf-docs"
+
+[params]
+  tagline = "Organization-wide documentation for the phppdf projects"
+  sourceURL = "https://github.com/phppdf/phppdf.github.io"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.highlight]
+  style = "github-dark"
+  noClasses = true
+  lineNos = false

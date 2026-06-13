@@ -1,0 +1,8 @@
+services:
+  webserver:
+    image: ghcr.io/phppdf/docker-image-hugo:dev
+    container_name: phppdf-org-docs
+    volumes:
+      - ./:/src
+    ports:
+      - "1300:1313"
